@@ -1,5 +1,3 @@
----
-
 ### 🛠️ Technologies and Tools I use:
 
 **Data Science & Machine Learning:**
@@ -13,7 +11,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/>
 </p>
 
-**Web Development (Supporting Stack):**
+**Additional Skills (Front-End):**
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="35" height="35"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="35" height="35"/>
@@ -26,9 +24,8 @@
 
 ### 👩‍💻 About Me:
 
-- 🔬 **Data Science & Machine Learning Enthusiast** focused on turning raw data and real-world scientific/healthcare problems into reliable ML pipelines.
-- 💻 **Full-Stack Capable:** Skilled in **HTML5, CSS3, Tailwind CSS, JavaScript, and React**, allowing me to build end-to-end interfaces and deploy models seamlessly.
-- 📊 **Core Focus:** Exploratory Data Analysis (EDA), feature engineering, leakage-safe validation, and deep learning (CV/NLP).
-- 🚀 **Always open for collaboration** on Data Science, AI, and full-stack ML projects.
-- 🌱 Continuously learning and building reproducible experiments on Kaggle & GitHub.
-
+- 🔬 **Data Science & Machine Learning** focused on turning raw data and scientific/healthcare problems into reliable ML workflows.
+- 📊 **Core Focus:** Exploratory Data Analysis (EDA), preprocessing diagnostics, leakage-safe validation, and deep learning (CV/NLP).
+- 🎨 **Additional Front-End Skills:** Familiar with **HTML5, CSS3, Tailwind CSS, JavaScript, and React** for building clean interfaces and project demos.
+- 🚀 Open to collaboration on Data Science, AI, and applied research projects.
+- 🌱 Reproducible experiments on Kaggle & GitHub.
